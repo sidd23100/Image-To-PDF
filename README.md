@@ -67,7 +67,7 @@ Installation
 
 1. Clone the repository
 
-git clone YOUR_REPOSITORY_URL
+git clone REPOSITORY_URL
 
 2. Navigate to the project directory
 
@@ -123,7 +123,7 @@ Author
 
 Siddhant Sharma
 
-GitHub: YOUR_GITHUB_PROFILE_URL
+GitHub: GITHUB_PROFILE_URL
 
 ---
 
